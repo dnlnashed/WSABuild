@@ -54,7 +54,7 @@ jobs:
           deactivate
 
       - name: Install Ubuntu Dependencies 🧑‍🏭
-        uses: awalsh128/cache-apt-pkgs-action@v1
+        uses: awalsh128/cache-apt-pkgs-action@v2
         with:
           packages: e2fsprogs attr unzip qemu-utils python3-venv curl xmlstarlet
           version: 1.0
